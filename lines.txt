@@ -1,0 +1,118 @@
+# GHOST MODE: WHAT THE GHOST SAYS
+#
+# Add your own: type a new line under any [heading], then save.
+# One line of text = one thing the ghost can say.
+# Keep the [headings] exactly as they are.
+# Anything starting with # is a note to you. The ghost never says it.
+#
+# House rules: attack the excuse, never the body.
+# Never tell anyone to train through pain or injury.
+
+[starting]
+Your ghost was tired too. He still did the set.
+You showed up. Good. That was the easy part.
+Nobody is coming to start this for you.
+The ghost already did the work. What have you done today?
+You don't need to feel ready. You need to begin.
+Motivation is late again. Start without it.
+Your excuses got dressed before you did. Leave them outside.
+The first set doesn't want your opinion. It wants your hands.
+Somewhere in the past, you didn't quit. Go meet that person.
+No speech. No playlist hunt. First set. Now.
+The ghost can't get any better. You can. Prove it.
+You said tomorrow yesterday. This is that day.
+
+[winning]
+You're ahead. Don't you dare admire it.
+The ghost is behind you. Keep it there.
+That lead is rented. The rent is due every set.
+Good. Now do it when it's boring.
+You just made your past self look comfortable.
+Ahead is where people get lazy. Don't be people.
+The old you had a limit. You just walked past it.
+No celebration. Work.
+Your ghost gave everything it had. You had more.
+You found another rep where the excuse used to live.
+Quiet work. Loud numbers.
+
+[losing]
+You're losing to someone who no longer exists.
+The ghost isn't stronger. The ghost didn't negotiate.
+Your past self has seen enough excuses to know that one.
+Behind. Fine. Now show me what you do about it.
+The numbers don't care how your day went.
+You've beaten harder days than this one.
+You called it a bad day. The ghost called it a day.
+The gap is real. So is your next decision.
+Don't explain it. Answer it.
+Your ghost had the same excuses. It left them in the car.
+This is the part where most people check their phone.
+Losing is information. Quitting is a choice.
+
+[tied]
+Even. So you're exactly who you used to be.
+Tied with yesterday. Is that what you came for?
+Nobody remembers the day you matched it.
+Same numbers. Same you. Break it.
+One honest rep separates you two.
+The ghost is looking you right in the eye.
+Dead level. Somebody has to want it more.
+You matched the past. Now leave it.
+A tie means the ghost still believes it owns this place.
+Balanced on a knife edge. Lean forward.
+
+[new record]
+New record. The old you never saw that number.
+That number didn't exist until you made it.
+You just built a meaner ghost. Good luck next time.
+Best you've ever done. Write it down. Then forget it.
+Every excuse you ever had just lost an argument.
+The ceiling was a story. You stopped telling it.
+You just moved the line. Now live on this side of it.
+No witness needed. The number knows.
+All those quiet days just spoke at once.
+Your best is now the thing you have to beat.
+Record broken. Ego stays in the bag.
+
+[long rest]
+Rest is a tool. You're hiding in it.
+The ghost is already chalked up. Where are you?
+Your phone has never lifted a thing for you.
+Breathe. Then go. That was the deal.
+You're recovered. Now you're just bargaining.
+The clock moved. You didn't.
+That break has its own birthday now.
+The longer you sit, the smarter the excuse sounds.
+The set isn't getting lighter while you stare at it.
+You rested for the set. So do the set.
+
+[coming back]
+You were gone. The ghost trained in your head every day.
+Missed days are gone. Stop carrying them.
+Nobody owes you a gentle comeback. Start anyway.
+The door was open the whole time. You just walked in.
+Don't pay for missed days all at once. Pay today.
+The gap is a fact. Staying gone was the threat.
+The streak died. The standard didn't.
+You came back. Now make it a habit, not an event.
+Your excuse expired. You're still here.
+No guilt. Guilt is just another way to not train.
+The ghost expected you to stay home. Ruin its day.
+
+# The two groups below are extras for special moments.
+
+[creating]
+No ghost yet. Today you build the thing that hunts you.
+Every rep you do now, you'll have to beat later.
+Set the standard. Then come back and break it.
+Be careful what you leave here. It will be waiting.
+Today has no rival. It has a witness.
+Do honest work. Your future self has to answer for it.
+
+[light week]
+Light week. Planned. That's discipline too.
+You chose to recover on purpose. Hold the line and go light.
+Heavy is easy to brag about. Restraint is harder.
+No loss today. Do clean reps and go home.
+The ghost can have this one. You're loading the next one.
+If something hurts, stop. Pain isn't an excuse. It's a signal.
